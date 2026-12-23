@@ -1,0 +1,27 @@
+VYBORA – Creator Challenge Network
+
+VYBORA is a website where people can watch videos, share their own videos and take part in different challenges.
+
+Main Features
+
+- User signup and login
+- Share and watch videos
+- Like and comment on videos
+- Create and join challenges
+- Earn points and badges
+
+Technology Stack
+
+- Frontend: React
+- Styling: Tailwind CSS
+- Backend: Node.js and Express.js
+- Database: MongoDB
+- AI: Gemini API
+
+Setup
+
+Coming soon.
+
+Project Goal
+
+To create a platform where people can share their talent, learn new things and participate in challenges.
